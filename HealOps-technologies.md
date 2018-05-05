@@ -7,7 +7,15 @@ Why? PowerShell has often times been my go-to programming language. However, whe
 ### PowerShell modules used
 
 **Pester**
+
 Pester is a test-driven-development framework (TDD). Programmed in PowerShell and has a good following in the PowerShell community. It is also in continued development > https://github.com/pester/Pester. And most importantly, for this project. Suited the needs of HealOps.
+
+**PowerShellTooling**
+
+Is a self-developed propietary module. It contains many smaller helper functions used in various places in HealOps.
+Instead of having theese functions scattered around or copied into whatever new module I was developing, I made this PowerShell module, to be able to adhere to the DRY principle and to ease the workload of developing new PowerShell modules.
+
+Find it here > https://github.com/larssb/PowerShellTooling (PSGallery is being considered).
 
 # Loosely coupled technologies
 
